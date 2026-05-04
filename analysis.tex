@@ -1,0 +1,48 @@
+\documentclass{article}
+\usepackage{amsmath}
+
+\title{Sorting Algorithms Performance Analysis}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Analysis}
+
+The performance of the sorting algorithms was evaluated for different input sizes, and the results are summarized below:
+
+\begin{itemize}
+
+\item \textbf{Bubble Sort:}  
+For small inputs (100 elements), it performed very fast (0.000073 s), but for 10,000 elements it increased to 0.54 seconds. 
+For 1,000,000 elements, it exceeded the time limit and resulted in a timeout.  
+This shows that Bubble Sort cannot handle large datasets efficiently due to its \(O(n^2)\) time complexity.
+
+\item \textbf{Insertion Sort:}  
+It performed efficiently for small inputs (0.000040 s for 100 elements), but slowed down significantly at 10,000 elements (0.16 s) and also resulted in a timeout for 1,000,000 elements.  
+Although slightly better than Bubble Sort for medium inputs, it still suffers from \(O(n^2)\) complexity and becomes impractical for large data.
+
+\item \textbf{Heap Sort:}  
+Heap Sort showed consistent performance across all input sizes. It completed in 0.0047 seconds for 10,000 elements and 0.50 seconds for 1,000,000 elements.  
+Its \(O(n \log n)\) complexity allows it to scale well with larger datasets.
+
+\item \textbf{Merge Sort:}  
+Merge Sort also performed efficiently and consistently. It took about 0.0057 seconds for 10,000 elements and 0.47 seconds for 1,000,000 elements.  
+Its stable \(O(n \log n)\) complexity makes it reliable for large inputs.
+
+\item \textbf{Quick Sort:}  
+Quick Sort was the fastest comparison-based algorithm. It completed in 0.0033 seconds for 10,000 elements and only 0.21 seconds for 1,000,000 elements.  
+Its average time complexity of \(O(n \log n)\) provides excellent performance in practice.
+
+\item \textbf{Counting Sort:}  
+Counting Sort achieved the best performance overall, completing in 0.0017 seconds for 10,000 elements and 0.020 seconds for 1,000,000 elements.  
+This is due to its \(O(n + k)\) complexity, which allows very fast execution when the value range is limited.
+
+\end{itemize}
+
+Overall, the results clearly show that algorithms with quadratic complexity are not suitable for large datasets, 
+while algorithms with \(O(n \log n)\) or better complexity perform efficiently even for very large inputs.
+
+\end{document}
